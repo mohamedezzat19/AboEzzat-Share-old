@@ -1,2 +1,4 @@
-rootProject.name = "Abo Ezzat Share"
-include ':app'
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }
+rootProject.name = "AboEzzat-Proxy-Router"
+include(":app")

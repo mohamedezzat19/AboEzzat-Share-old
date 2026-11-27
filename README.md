@@ -1,2 +1,18 @@
-# AboEzzat-Share
-Abo Ezzat Android Share App
+# AboEzzat Proxy Router
+
+مشروع أندرويد جديد بلغة Java، أُنشئ بدلاً من تطبيق Share القديم.
+
+## المرحلة الحالية: Network feasibility prototype
+
+- فحص الشبكة النشطة وهل أندرويد أكد وجود إنترنت.
+- رصد حالة Captive Portal عندما يعلنها النظام.
+- فتح إعدادات نقطة الاتصال لاختبار مشاركة اتصال Wi-Fi على الهاتف.
+- لا يحتوي هذا الإصدار على ادعاء بأن حركة أجهزة Hotspot تُحوّل تلقائياً إلى SOCKS5.
+
+## قيد تقني أساسي
+
+تطبيق Android عادي لا يملك عادةً صلاحية اعتراض وتحويل حركة Tethering الواردة من الأجهزة الأخرى إلى SOCKS5 بصورة شفافة. يتطلب ذلك دعماً من النظام/الشركة المصنّعة أو صلاحيات نظام/Root، أو مسار VPN مناسباً (والذي قد يُظهر علامة VPN). لذلك يجب إثبات المسار على الجهاز الفعلي قبل بناء واجهة تشغيل نهائية.
+
+## Build
+
+GitHub Actions builds a debug APK on every push to main and on manual workflow dispatch.
