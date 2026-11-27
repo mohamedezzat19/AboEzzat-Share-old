@@ -107,7 +107,7 @@ public class MainActivity extends Activity {
 
     private void openHotspotSettings() {
         try {
-            startActivity(new Intent(Settings.ACTION_TETHER_SETTINGS));
+            startActivity(new Intent("android.settings.TETHER_SETTINGS"));
         } catch (Exception e) {
             try {
                 startActivity(new Intent(Settings.ACTION_WIRELESS_SETTINGS));
